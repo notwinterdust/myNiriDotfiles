@@ -13,6 +13,7 @@ Standalone, **iNiR-free** Niri desktop dotfiles replicating the exact layout, ke
 | Lock Screen | `swaylock` |
 | Power Menu | `wlogout` (with `fuzzel` fallback) |
 | Wallpaper & Dynamic Theme | `awww` + `matugen` |
+| Desktop Clock Widget | `conky` (Wayland transparent clock) |
 | Screenshots & OCR | `grim` + `slurp` + `swappy` + `tesseract` |
 | Screen Recording | `wf-recorder` |
 | Terminal & Shell | `kitty` + `fish` + `starship` + `eza` |

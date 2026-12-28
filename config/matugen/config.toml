@@ -40,3 +40,7 @@ output_path = "~/.config/gtk-4.0/colors.css"
 [templates.btop]
 input_path = "~/.config/matugen/templates/btop.theme"
 output_path = "~/.config/btop/themes/ii-auto.theme"
+
+[templates.conky]
+input_path = "~/.config/matugen/templates/conky.conf"
+output_path = "~/.config/conky/conky.conf"

@@ -59,6 +59,7 @@ REPO_PACKAGES=(
     wlogout
     awww
     matugen
+    conky
 
     # Screenshots, OCR, Recording, Clipboard, Media & Brightness
     grim

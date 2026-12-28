@@ -20,3 +20,6 @@ spawn-sh-at-startup "/usr/lib/polkit-kde-authentication-agent-1 || /usr/lib/polk
 // Network & Bluetooth tray applets
 spawn-at-startup "nm-applet" "--indicator"
 spawn-at-startup "blueman-applet"
+
+// Desktop clock widget
+spawn-sh-at-startup "conky -c ~/.config/conky/conky.conf"
