@@ -80,6 +80,11 @@ if [[ ! -d "$HOME/.config/quickshell/inir/modules/nihil" ]]; then
     "$INIR_BIN" hub install --accept-reach nihil || warn "Could not install nihil from hub; run: inir hub install nihil"
 fi
 
+if [[ -d "$HOME/.config/quickshell/inir/modules/nihil/settings" ]] && command -v python3 >/dev/null 2>&1; then
+    info "Hiding other theme families from NiHiL Settings..."
+    python3 "$REPO_DIR/scripts/patch-nihil-settings.py" "$HOME/.config/quickshell/inir/modules/nihil/settings" || true
+fi
+
 # ── Extra apps & tools from these dotfiles ──────────────────────────────────
 EXTRA_PACKAGES=(
     btop

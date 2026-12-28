@@ -2295,11 +2295,7 @@
     ],
     "factoryPanels": 2,
     "familyCycle": [
-        "ii",
-        "waffle",
-        "iris",
-        "nihil",
-        "ansi"
+        "nihil"
     ],
     "familyTransitionAnimation": true,
     "gameMode": {
