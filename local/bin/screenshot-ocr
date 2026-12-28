@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+TEXT=$(grim -g "$(slurp)" - | tesseract stdin stdout -l eng 2>/dev/null || true)
+if [[ -n "$TEXT" ]]; then
+    printf '%s' "$TEXT" | wl-copy
+    command -v notify-send >/dev/null 2>&1 && notify-send "OCR" "Copied recognized text to clipboard."
+else
+    command -v notify-send >/dev/null 2>&1 && notify-send "OCR" "No text recognized."
+fi

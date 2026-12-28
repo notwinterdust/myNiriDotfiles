@@ -1,0 +1,26 @@
+# BEGIN inir-managed
+[general]
+framerate = 60
+sensitivity = 100
+bar_width = 2
+bar_spacing = 1
+
+[input]
+method = pipewire
+source = auto
+
+[output]
+channels = stereo
+
+[color]
+background = '#131315'
+gradient = 1
+gradient_color_1 = '#C0C3EE'
+gradient_color_2 = '#DBBFD2'
+gradient_color_3 = '#C7C5D0'
+gradient_color_4 = '#EABCB6'
+gradient_color_5 = '#B5CCBA'
+gradient_color_6 = '#E2E1F2'
+gradient_color_7 = '#F4DCEB'
+gradient_color_8 = '#43455C'
+# END inir-managed

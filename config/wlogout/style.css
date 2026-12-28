@@ -1,0 +1,33 @@
+@import "colors.css";
+
+* {
+  font-family: "Google Sans Flex", sans-serif;
+  background-image: none;
+}
+
+window {
+  background-color: alpha(@surface, 0.85);
+}
+
+button {
+  color: @on_surface;
+  background-color: alpha(@surface_container, 0.9);
+  border: 1px solid @outline_variant;
+  border-radius: 16px;
+  margin: 12px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 25%;
+}
+
+button:focus, button:active, button:hover {
+  background-color: @primary_container;
+  color: @on_primary_container;
+  border-color: @primary;
+}
+
+#lock { background-image: image(url("/usr/share/wlogout/icons/lock.png")); }
+#logout { background-image: image(url("/usr/share/wlogout/icons/logout.png")); }
+#suspend { background-image: image(url("/usr/share/wlogout/icons/suspend.png")); }
+#reboot { background-image: image(url("/usr/share/wlogout/icons/reboot.png")); }
+#shutdown { background-image: image(url("/usr/share/wlogout/icons/shutdown.png")); }

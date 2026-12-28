@@ -1,0 +1,22 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// 50 — Processes spawned at login
+// ─────────────────────────────────────────────────────────────────────────────
+
+// Wallpaper daemon (swww/awww) + backdrop restore
+spawn-at-startup "awww-daemon"
+spawn-sh-at-startup "sleep 0.5 && ~/.local/bin/restore-wallpaper"
+
+// Status bar & notification center
+spawn-at-startup "waybar"
+spawn-at-startup "swaync"
+
+// Clipboard history (wl-paste + cliphist)
+spawn-at-startup "wl-paste" "--type" "text" "--watch" "cliphist" "store"
+spawn-at-startup "wl-paste" "--type" "image" "--watch" "cliphist" "store"
+
+// Polkit authentication agent
+spawn-sh-at-startup "/usr/lib/polkit-kde-authentication-agent-1 || /usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
+
+// Network & Bluetooth tray applets
+spawn-at-startup "nm-applet" "--indicator"
+spawn-at-startup "blueman-applet"

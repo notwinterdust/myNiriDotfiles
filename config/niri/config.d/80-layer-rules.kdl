@@ -1,0 +1,22 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// 80 — Layer rules
+// ─────────────────────────────────────────────────────────────────────────────
+
+// Wallpaper backdrop in overview
+layer-rule {
+    match namespace="^awww-daemon$"
+    match namespace="^swww-daemon$"
+    place-within-backdrop true
+    opacity 1.0
+}
+
+// Translucent surfaces
+layer-rule {
+    match namespace="^waybar$"
+    match namespace="^swaync-control-center$"
+    match namespace="^swaync-notification-window$"
+    match namespace="^launcher$"
+    background-effect {
+        xray false
+    }
+}

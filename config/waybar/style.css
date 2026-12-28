@@ -1,0 +1,94 @@
+@import "colors.css";
+
+* {
+  font-family: "Google Sans Flex", "JetBrainsMono Nerd Font", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 0;
+}
+
+window#waybar {
+  background: alpha(@surface, 0.78);
+  color: @on_surface;
+  border-radius: 14px;
+  border: 1px solid alpha(@outline_variant, 0.55);
+}
+
+#custom-launcher {
+  color: @primary;
+  font-size: 16px;
+  padding: 0 12px 0 14px;
+}
+
+#workspaces {
+  background: alpha(@surface_container, 0.75);
+  border-radius: 10px;
+  margin: 4px 4px;
+  padding: 0 6px;
+}
+
+#workspaces button {
+  color: @on_surface_variant;
+  padding: 0 6px;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+  color: @primary;
+}
+
+#window {
+  color: @on_surface_variant;
+  padding: 0 10px;
+}
+
+#clock {
+  background: alpha(@surface_container, 0.75);
+  color: @on_surface;
+  border-radius: 10px;
+  padding: 0 14px;
+  margin: 4px 0;
+}
+
+#mpris {
+  background: alpha(@primary_container, 0.6);
+  color: @on_primary_container;
+  border-radius: 10px;
+  padding: 0 12px;
+  margin: 4px 0;
+}
+
+#tray,
+#pulseaudio,
+#backlight,
+#network,
+#bluetooth,
+#battery,
+#custom-notification,
+#custom-power {
+  background: alpha(@surface_container, 0.75);
+  color: @on_surface;
+  border-radius: 10px;
+  padding: 0 10px;
+  margin: 4px 2px;
+}
+
+#battery.warning {
+  color: #FFB779;
+}
+
+#battery.critical {
+  color: @error;
+}
+
+#custom-notification {
+  color: @primary;
+  padding: 0 12px;
+}
+
+#custom-power {
+  color: @error;
+  padding: 0 12px;
+  margin-right: 6px;
+}
