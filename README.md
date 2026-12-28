@@ -16,6 +16,7 @@ Standalone, **iNiR-free** Niri desktop dotfiles replicating the exact layout, ke
 | Screenshots & OCR | `grim` + `slurp` + `swappy` + `tesseract` |
 | Screen Recording | `wf-recorder` |
 | Terminal & Shell | `kitty` + `fish` + `starship` + `eza` |
+| Editor | `neovim` (LazyVim + glassy transparent theme) |
 | GTK / Qt Theming | `adw-gtk-theme` + `Darkly` (`qt5ct`/`qt6ct`) + `Papirus-Dark` + `capitaine-cursors` |
 | Apps | `firefox`, `nautilus`, `btop`, `cava`, `fastfetch`, `pavucontrol`, `blueman`, `nm-connection-editor` |
 

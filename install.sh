@@ -107,6 +107,10 @@ REPO_PACKAGES=(
     btop
     cava
     fastfetch
+    neovim
+    ripgrep
+    fd
+    fzf
     nautilus
     firefox
 )
