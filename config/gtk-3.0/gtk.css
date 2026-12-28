@@ -168,5 +168,3 @@ spinbutton:focus {
 menu separator {
     background-color: alpha(#f5f6f8, 0.12);
 }
-
-@import "colors.css";
