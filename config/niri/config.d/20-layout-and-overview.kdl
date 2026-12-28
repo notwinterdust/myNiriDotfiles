@@ -20,16 +20,16 @@ layout {
 
     focus-ring {
         width 2
-        active-color "#C0C3EE"
-        inactive-color "#47464B"
+        active-color "#E5E7EB"
+        inactive-color "#3A3D45"
     }
 
     border {
         off
         width 2
-        active-color "#C0C3EE"
-        inactive-color "#47464B"
-        urgent-color "#EABCB6"
+        active-color "#E5E7EB"
+        inactive-color "#3A3D45"
+        urgent-color "#F87171"
     }
 
     shadow {
@@ -42,5 +42,5 @@ layout {
 
 overview {
     zoom 0.5
-    backdrop-color "#131315"
+    backdrop-color "#0C0D10"
 }
