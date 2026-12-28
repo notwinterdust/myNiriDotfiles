@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+CHOICE=$(printf '%s\n' \
+  "󰌌  Keyboard Shortcuts" \
+  "󰸉  Wallpaper & Theme" \
+  "󰍹  Displays" \
+  "󰏘  GTK Appearance (nwg-look)" \
+  "󰏘  Qt Appearance (qt6ct)" \
+  "󰕾  Audio Mixer (pavucontrol)" \
+  "󰖩  Network Connections" \
+  "󰂯  Bluetooth Manager" \
+  "󰉋  File Manager (nautilus)" \
+  "󰒓  Edit Niri User Config" \
+  | fuzzel --dmenu -p 'Settings: ')
+
+case "${CHOICE:-}" in
+  *Shortcuts*)      niri msg action show-hotkey-overlay ;;
+  *Wallpaper*)      exec "$HOME/.local/bin/wallpaper-picker" ;;
+  *Displays*)       exec nwg-displays ;;
+  *GTK*)            exec nwg-look ;;
+  *Qt*)             exec qt6ct ;;
+  *Audio*)          exec pavucontrol ;;
+  *Network*)        exec nm-connection-editor ;;
+  *Bluetooth*)      exec blueman-manager ;;
+  *File\ Manager*)  exec nautilus ;;
+  *Edit\ Niri*)     exec kitty -e nvim "$HOME/.config/niri/config.d/90-user-extra.kdl" ;;
+esac

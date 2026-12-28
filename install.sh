@@ -112,6 +112,11 @@ REPO_PACKAGES=(
     fd
     fzf
     nautilus
+    gvfs
+    gvfs-mtp
+    file-roller
+    nwg-look
+    nwg-displays
     firefox
 )
 

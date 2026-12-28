@@ -39,6 +39,9 @@ binds {
     // Cheatsheet (Niri built-in hotkey overlay)
     Mod+exclam { show-hotkey-overlay; }
 
+    // Settings menu (Displays, GTK/Qt, Audio, Network, Shortcuts, Config)
+    Mod+Comma { spawn-sh "~/.local/bin/settings-menu"; }
+
     // Session & power menu (wlogout / fuzzel fallback)
     Mod+Shift+Q repeat=false { spawn-sh "~/.local/bin/power-menu"; }
 

@@ -23,6 +23,7 @@
     "network",
     "bluetooth",
     "battery",
+    "custom/settings",
     "custom/notification",
     "custom/power"
   ],
@@ -122,6 +123,13 @@
     "on-click": "swaync-client -t -sw",
     "on-click-right": "swaync-client -d -sw",
     "escape": true
+  },
+
+  "custom/settings": {
+    "format": "󰒓",
+    "tooltip-format": "Settings & Shortcuts (Mod+,)",
+    "on-click": "~/.local/bin/settings-menu",
+    "on-click-right": "niri msg action show-hotkey-overlay"
   },
 
   "custom/power": {

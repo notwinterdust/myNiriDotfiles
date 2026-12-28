@@ -35,6 +35,8 @@ Use `./install.sh --noconfirm` for unattended installation.
 > **Note:** Keyboard layout is set to `fr` (AZERTY) in `config/niri/config.d/10-input-and-cursor.kdl`, and workspace/column binds in `70-binds.kdl` match AZERTY. Change `layout "fr"` and workspace keys if you use QWERTY.
 
 - `Mod+Space`: App launcher (`fuzzel`)
+- `Mod+,`: Settings menu (Displays, GTK/Qt, Audio, Network, Shortcuts, Config)
+- `Mod+!`: Keyboard shortcuts cheatsheet (`show-hotkey-overlay`)
 - `Mod+T` / `Mod+Return`: Terminal (`kitty`)
 - `Super+W`: Browser (`firefox`)
 - `Super+E`: File manager (`nautilus`)

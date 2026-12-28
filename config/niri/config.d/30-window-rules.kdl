@@ -54,6 +54,6 @@ window-rule {
 
 // Floating utility apps
 window-rule {
-    match app-id=r#"^(pavucontrol|org\.pulseaudio\.pavucontrol|blueman-manager|nm-connection-editor|swappy|org\.gnome\.Calculator)$"#
+    match app-id=r#"^(pavucontrol|org\.pulseaudio\.pavucontrol|blueman-manager|nm-connection-editor|swappy|org\.gnome\.Calculator|nwg-look|nwg-displays|qt6ct|qt5ct)$"#
     open-floating true
 }
