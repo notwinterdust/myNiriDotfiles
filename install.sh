@@ -56,7 +56,6 @@ REPO_PACKAGES=(
     fuzzel
     swaync
     swaylock
-    wlogout
     awww
     matugen
     conky
@@ -125,6 +124,7 @@ info "Installing official repository packages..."
 sudo pacman -S --needed $NOCONFIRM "${REPO_PACKAGES[@]}"
 
 AUR_PACKAGES=(
+    wlogout
     darkly-bin
     ttf-gabarito-git
     ttf-google-sans
