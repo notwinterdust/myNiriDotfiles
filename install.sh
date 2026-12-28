@@ -58,7 +58,7 @@ REPO_PACKAGES=(
     swaylock
     awww
     matugen
-    conky
+    wlsunset
 
     # Screenshots, OCR, Recording, Clipboard, Media & Brightness
     grim
@@ -125,6 +125,7 @@ sudo pacman -S --needed $NOCONFIRM "${REPO_PACKAGES[@]}"
 
 AUR_PACKAGES=(
     wlogout
+    eww
     darkly-bin
     ttf-gabarito-git
     ttf-google-sans
